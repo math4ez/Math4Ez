@@ -1,62 +1,51 @@
-<div align="center">
-  <img src="https://profile-counter.glitch.me/math4ez/count.svg?" />
-</div>
+# Olá, eu sou o Matheus Brasil 👋
 
-### Olá! Eu sou o Matheus Brasil 👋
+**IA · Automação · Suporte**
 
-- 🔭 Analista de Suporte N2 no TRT1-RJ (Stefanini) — sustentação de infraestrutura de TI, redes, Active Directory e cumprimento de SLA
-- 🎓 Pós-graduando em Governança e Gestão de TI — SENAC São Paulo (conclusão em dez/2026)
-- 🤖 Foco profissional em IA: AI-900 — Fundamentos de IA no Azure (concluído) · Excel com IA · Python e SQL
-- 💼 Aberto a oportunidades home office em IA
-- 📫 matheuslavrabrasil@gmail.com
+Construo soluções de IA e automação aplicadas a problemas reais de suporte e operação de TI.
 
-###
+- 🔭 Analista de Suporte N2 no TRT1-RJ, via Stefanini — infraestrutura, redes, Active Directory, Microsoft 365 e SLA
+- 🎓 Pós-graduado em Governança e Gestão de TI pelo Senac São Paulo
+- 🤖 IA aplicada com Python, RAG, embeddings, FastAPI, scikit-learn e automação de relatórios
+- 🌐 Inglês B1 — leitura técnica e comunicação intermediária
+- 📫 [matheuslavrabrasil@gmail.com](mailto:matheuslavrabrasil@gmail.com)
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=math4ez&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=aura_dark&locale=en&hide_border=false&order=1" height="175" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=math4ez&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=aura_dark&hide_border=false&order=2" height="175" alt="languages graph" />
-</div>
+## 🚀 Projetos de IA e automação
 
-###
+- **[Gerador inteligente de documentação de APIs](https://github.com/math4ez/gerador-documentacao-api)** — analisa repositórios públicos e gera documentação com evidências de arquivo e linha. [Demo](https://math4ez.github.io/Portfolio-PRINCIPAL/gerador-documentacao-api/)
+- **[Assistente de suporte com RAG](https://github.com/math4ez/assistente-suporte-rag)** — respostas com fontes citadas, busca híbrida, upload de documentos e Microsoft Learn. [Demo](https://math4ez.github.io/Portfolio-PRINCIPAL/assistente-suporte/)
+- **[Detector de phishing em e-mails](https://github.com/math4ez/detector-phishing-email)** — classificação com TF-IDF e regressão logística, com sinais de alerta explicáveis. [Demo](https://math4ez.github.io/Portfolio-PRINCIPAL/detector-phishing/)
+- **[Triagem inteligente de chamados](https://github.com/math4ez/triagem-ia-chamados-suporte)** — classifica categoria e prioridade de chamados de suporte. [Demo](https://math4ez.github.io/Portfolio-PRINCIPAL/triagem-ia/)
+- **[Relatório automático de chamados](https://github.com/math4ez/relatorio-automatico-chamados-suporte)** — transforma CSV/Excel em indicadores de volume, resolução e SLA. [Demo](https://math4ez.github.io/Portfolio-PRINCIPAL/relatorio-chamados/)
 
-### 🛠️ Tecnologias e ferramentas
+O assistente, a triagem e o relatório se conectam em um fluxo leve: **assistente → triagem → relatório**.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="30" alt="azure logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo" />
-</div>
-
-###
-
-### 🚀 Projetos em destaque
-
-- [Organizador de Declaração de Imposto de Renda](https://github.com/math4ez/Organizador-de-Declaracao-de-Imposto-de-Renda) — ferramenta para organizar a coleta de dados da declaração anual de IR.
-- [Ferramenta de Controle de Investimentos com Excel](https://github.com/math4ez/Ferramenta-de-Controle-de-Investimentos-com-Excel) — controle de investimentos em planilha.
-- [ifoot](https://github.com/math4ez/ifoot) — aplicativo em TypeScript.
-- [quiz](https://github.com/math4ez/quiz) — quiz interativo em JavaScript.
-- [matheusbrasil.github.io](https://github.com/math4ez/matheusbrasil.github.io) — meu portfólio.
-
-###
+## 🛠️ Tecnologias
 
 <div align="left">
-  <a href="https://www.linkedin.com/in/matheus-brasil-8a0528203/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href="mailto:matheuslavrabrasil@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.instagram.com/math_br2/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="30" alt="FastAPI" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="30" alt="Microsoft Azure" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="30" alt="SQLite" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="MySQL" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="TypeScript" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML5" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS3" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="Linux" />
 </div>
+
+## 🔗 Links
+
+[Portfólio](https://math4ez.github.io/Portfolio-PRINCIPAL/) · [LinkedIn](https://www.linkedin.com/in/matheus-brasil-8a0528203/) · [Instagram](https://www.instagram.com/math_br2/)
