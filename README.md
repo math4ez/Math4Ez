@@ -6,6 +6,7 @@ Construo soluções de IA e automação aplicadas a problemas reais de suporte e
 
 - 🔭 Analista de Suporte N2 no TRT1-RJ, via Stefanini — infraestrutura, redes, Active Directory, Microsoft 365 e SLA
 - 🎓 Pós-graduado em Governança e Gestão de TI pelo Senac São Paulo
+- 🏅 Certificado Profissional Microsoft Azure AI Essentials (Microsoft e LinkedIn, concluído em 08/12/2026)
 - 🤖 IA aplicada com Python, RAG, embeddings, FastAPI, scikit-learn e automação de relatórios
 - 🌐 Inglês B1 — leitura técnica e comunicação intermediária
 - 📫 [matheuslavrabrasil@gmail.com](mailto:matheuslavrabrasil@gmail.com)
