@@ -50,4 +50,4 @@ O assistente, a triagem e o relatório se conectam em um fluxo leve: **assistent
 
 ## 🔗 Links
 
-[Portfólio](https://math4ez.github.io/Portfolio-PRINCIPAL/) · [LinkedIn](https://www.linkedin.com/in/matheus-brasil-8a0528203/) · [Instagram](https://www.instagram.com/math_br2/)
+[Portfólio](https://math4ez.github.io/Portfolio-PRINCIPAL/) · [LinkedIn](https://www.linkedin.com/in/matheus-brasil-ti/) · [Instagram](https://www.instagram.com/math_br2/)
